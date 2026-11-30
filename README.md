@@ -54,5 +54,3 @@ Develop and test using an isolated, low-voltage setup. Do not connect this proto
 - Data logging and IoT monitoring
 - Fault classification using a properly trained and validated model
 
-## Contributors
-Add your team member names here.
